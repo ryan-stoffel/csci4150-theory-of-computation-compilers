@@ -1,0 +1,39 @@
+% program 1
+i a
+f b
+a = 5
+b = a + 3.2
+p b
+% program 2
+i c
+i d
+i e
+c = 3
+d = 4
+e = a * b
+p e
+% program 3
+f x
+i y
+a = 3.7
+b = 2 + a
+p b
+% program 4
+f q
+i p
+p = 2
+q = p + 2.4
+p q
+% program 5
+i d
+f t
+t = 3.1
+d = 1
+f = t - d
+p f
+% program 6
+i w
+f z
+w = 1
+z = 3.9 - w
+p
