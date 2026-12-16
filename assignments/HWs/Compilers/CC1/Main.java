@@ -1,22 +1,11 @@
+// Scans the example ac program from the textbook and prints every token.
 public class Main {
     public static void main(String[] args) {
-        // pseudocode for ScanDigits function
-        // function ScanDigits() returns token {
-        //     tok.val <- " "
-        //     while(s.peek() is an element of {0, 1, ..., 9}) {
-        //         tok.val <- tok.val + s.advance()
-        //     }
-        //     if(s.peek() != ".") {
-        //         tok.type <- inum
-        //     } else {
-        //         tok.type <- fnum
-        //         tok.val <- tok.val + s.advance()
-        //         while(s.peek() is an element of {0, 1, ..., 9}) {
-        //             tok.val <- tok.val + s.advance()
-        //         }
-        //     }
-        //     return(tok)
-        //     end
-        // }
+        Scanner scanner = new Scanner("f b i a a = 5 b = a + 3.2 p b");
+        Token tok;
+        do {
+            tok = scanner.scanner();
+            tok.print();
+        } while (tok.type != TYPE.EOF);
     }
 }
